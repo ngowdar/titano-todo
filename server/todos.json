@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "text": "Sort & pack kitchen boxes",
+    "done": false,
+    "color": "orange",
+    "created": 1774619652
+  },
+  {
+    "id": 2,
+    "text": "Label all boxes by room",
+    "done": false,
+    "color": "cyan",
+    "created": 1774619652
+  },
+  {
+    "id": 3,
+    "text": "Schedule internet transfer",
+    "done": false,
+    "color": "yellow",
+    "created": 1774619652
+  },
+  {
+    "id": 4,
+    "text": "Forward mail to new address",
+    "done": false,
+    "color": "yellow",
+    "created": 1774619652
+  },
+  {
+    "id": 5,
+    "text": "Pack Ava's room toys + clothes",
+    "done": false,
+    "color": "magenta",
+    "created": 1774619652
+  },
+  {
+    "id": 6,
+    "text": "Confirm movers for Apr 4-5",
+    "done": false,
+    "color": "red",
+    "created": 1774619652
+  },
+  {
+    "id": 7,
+    "text": "Donate/trash unwanted furniture",
+    "done": false,
+    "color": "green",
+    "created": 1774619652
+  },
+  {
+    "id": 8,
+    "text": "Pack electronics & cable bags",
+    "done": false,
+    "color": "cyan",
+    "created": 1774619652
+  }
+]
